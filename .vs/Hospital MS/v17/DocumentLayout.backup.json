@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\New folder\\Hospital MS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|e:\\new folder\\hospital ms\\hospital ms\\doctorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\doctorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|e:\\new folder\\hospital ms\\hospital ms\\patientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\patientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\patientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\patientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|e:\\new folder\\hospital ms\\hospital ms\\doctorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\doctorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|e:\\new folder\\hospital ms\\hospital ms\\doctorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\doctorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\patientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\patientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|E:\\New folder\\Hospital MS\\hospital ms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143BF644-E08A-4A6E-B5E1-CA65633D4E0D}|Hospital MS\\Hospital MS.csproj|solutionrelative:hospital ms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 221,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoctorForm.Designer.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.Designer.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\DoctorForm.Designer.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.Designer.cs",
+              "RelativeToolTip": "Hospital MS\\DoctorForm.Designer.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAlwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T03:22:56.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoctorForm.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\DoctorForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.cs*",
+              "RelativeToolTip": "Hospital MS\\DoctorForm.cs*",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwIYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T03:22:41.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorForm.cs [Design]",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\DoctorForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\DoctorForm.cs [Design]*",
+              "RelativeToolTip": "Hospital MS\\DoctorForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T03:06:31.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PatientForm.Designer.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.Designer.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\PatientForm.Designer.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.Designer.cs",
+              "RelativeToolTip": "Hospital MS\\PatientForm.Designer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:52:35.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientForm.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\PatientForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.cs",
+              "RelativeToolTip": "Hospital MS\\PatientForm.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAAwJYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:52:22.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\DashboardForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\DashboardForm.cs",
+              "RelativeToolTip": "Hospital MS\\DashboardForm.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAawDQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:18:18.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientForm.cs [Design]",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\PatientForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\PatientForm.cs [Design]",
+              "RelativeToolTip": "Hospital MS\\PatientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:17:46.765Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardForm.cs [Design]",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\DashboardForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\DashboardForm.cs [Design]",
+              "RelativeToolTip": "Hospital MS\\DashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:05:47.282Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\LoginForm.Designer.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Hospital MS\\LoginForm.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:00:36.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\LoginForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.cs",
+              "RelativeToolTip": "Hospital MS\\LoginForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvxsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:00:21.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Hospital MS\\LoginForm.cs",
+              "ToolTip": "E:\\New folder\\Hospital MS\\Hospital MS\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Hospital MS\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:45:11.261Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

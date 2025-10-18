@@ -1,0 +1,14 @@
+E:\New folder\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe.config
+E:\New folder\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe
+E:\New folder\Hospital MS\Hospital MS\bin\Debug\Hospital MS.pdb
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.AssemblyReference.cache
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.LoginForm.resources
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Properties.Resources.resources
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.GenerateResource.cache
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.CoreCompileInputs.cache
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.exe
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.pdb
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital MS.exe.config
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.DashboardForm.resources
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.PatientForm.resources
+E:\New folder\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.DoctorForm.resources
